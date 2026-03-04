@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .delete-btn {
+        margin-left: 10px;
+        cursor: pointer;
+        background: red;
+        color: white;
+        border: none;
+        padding: 4px 8px;
+      }
+      .edit-price-btn {
+        margin-left: 10px;
+        cursor: pointer;
+        background: green;
+        color: white;
+        border: none;
+        padding: 4px 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Danh sách sản phẩm chợ tết</h1>
+    <input type="text" id="search-input" placeholder="Tìm sản phẩm..." />
+    <div class="sort-controls">
+      <button id="sort-asc">Sắp xếp tăng dần</button>
+      <button id="sort-des">Sắp xếp giảm dần</button>
+    </div>
+    <ul id="product-list"></ul>
+    <form id="product-form">
+      <input type="text" id="product-name" placeholder="Tên sản phẩm" />
+      <input type="number" id="product-price" placeholder="Giá (VNĐ)" />
+      <button type="submit">Thêm sản phẩm</button>
+    </form>
+    <script src="bai2.js"></script>
+  </body>
+</html>
